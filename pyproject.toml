@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proyecto-ml-reduccion-musical"
+version = "0.1.0"
+description = "Comparación de algoritmos de Machine Learning (kNN, Regresión Lineal/Logística, Árboles, Random Forest, Grid Search y Random Search) aplicados a la reducción musical."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "scikit-learn>=1.4.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+    "seaborn>=0.13.0",
+    "ipykernel>=6.29.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "data*"]
